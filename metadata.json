@@ -1,0 +1,6 @@
+{
+  "name": "International Transportation — Chapter 1 Revision",
+  "description": "Interactive term glossary, flashcards, practice quizzes, and logistics concept labs for International Transportation (Chapter 1).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
